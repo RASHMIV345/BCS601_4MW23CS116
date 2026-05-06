@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Number Checker</title>
+<style>
+body {
+    font-family: Arial;
+    background: linear-gradient(to right, #ff7e5f, #feb47b);
+    text-align: center;
+    color: white;
+}
+.card {
+    background: white;
+    color: black;
+    padding: 20px;
+    width: 300px;
+    margin: auto;
+    border-radius: 10px;
+}
+input, button {
+    margin: 10px;
+    padding: 10px;
+}
+</style>
+</head>
+
+<body>
+
+<h1>Number Checker App</h1>
+
+<a href="/?tab=prime">Prime</a> |
+<a href="/?tab=square">Square</a> |
+<a href="/?tab=cube">Cube</a>
+
+<div class="card">
+
+{% if active == "prime" %}
+<form method="post">
+<input name="num" placeholder="Enter number"><br>
+<button>Check Prime</button>
+</form>
+{% endif %}
+
+{% if active == "square" %}
+<form method="post">
+<input name="num" placeholder="Enter number"><br>
+<button>Find Square</button>
+</form>
+{% endif %}
+
+{% if active == "cube" %}
+<form method="post">
+<input name="num" placeholder="Enter number"><br>
+<button>Find Cube</button>
+</form>
+{% endif %}
+
+<h3>{{ result }}</h3>
+
+</div>
+
+</body>
+</html>
